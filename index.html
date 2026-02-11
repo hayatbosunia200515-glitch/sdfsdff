@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1, user-scalable=no">
+    <meta name="csrf-token" content="nUe3p1mQveCc0oNl6UWdbUKg8A4IWynRi1XCuPOP">
+    <title>Dailyloan24 - Home</title>
+    <meta name="title" content="Dailyloan24 - Home">
+
+    <meta name="description" content="Dailyloan24 - Unlimited Quick Loan Site">
+    <meta name="keywords" content="Dailyloan24.com,Instant loan BD, online loan Bangladesh, personal loan BD, business loan BD, quick cash loan BD, low-interest loans BD, loan application Bangladesh, taka loan online, fast loan approval BD, emergency loan BD, home loan Bangladesh, car loan">
+    <link rel="shortcut icon" href="images/logo/favicon.ico" type="image/x-icon">
+
+
+    <link rel="apple-touch-icon" href="images/logo/logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Dailyloan24 - Home">
+
+    <meta itemprop="name" content="Dailyloan24 - Home">
+    <meta itemprop="description" content="Dailyloan24 - Unlimited Quick Loan Site">
+    <meta itemprop="image" content="images/logo/logo.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dailyloan24 - Unlimited Quick Loan Site">
+    <meta property="og:description" content="Dailyloan24 - Unlimited Quick Loan Site">
+    <meta property="og:image" content="images/logo/logo.png">
+    <meta property="og:image:type" content="png">
+    <meta property="og:image:width" content="1180">
+    <meta property="og:image:height" content="600">
+    <meta property="og:url" content="https://Dailyloan24.com">
+    <meta name="twitter:card" content="summary_large_image">
+
+
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/boxicons/css/boxicons.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+
+</body>
+
+</html>
+       <!-- App Header -->
+      <div class="appHeader text-light">
+        
+           
+        <div class="left">
+            <a href="#" class="headerButton" data-bs-toggle="modal" data-bs-target="#sidebarPanel">
+                <img src="images/xitdev.png" alt="avatar" class="img-fluid border rounded-circle" style="width: 40px;height: 40px;">
+                
+            </a>
+        </div>
+
+ 
+        <div class="pageTitle left text-light">
+        a1ikwu6edpesfc        </div>   
+<div class="pageTitle left" style="margin-top: 15px;font-size: 12px;">
+    <span id="tap" onclick="showBalance()">Tap To Balance</span>
+    <span id="bal">0.00 ৳</span>
+</div>
+
+<!-- External JavaScript file -->
+<script>
+    function showBalance() {
+        var balanceElement = document.getElementById("bal");
+        var tapElement = document.getElementById("tap");
+
+        // Show balance
+        balanceElement.style.display = "inline";
+        tapElement.textContent = ""; // Change button text
+
+        // After 5 seconds, revert back to "Tap To Balance"
+        setTimeout(function() {
+            balanceElement.style.display = "none";
+            tapElement.textContent = "Tap To Balance"; // Change button text back
+        }, 5000);
+    }
+</script>
+        <div class="right">
+            <a href="logout.php">
+                <span class="rounded-full absolute"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-7 font-bold cursor-pointer w-7 text-light" style="margin-right: 5px;background: none;color:#fff;padding: 3px;border-radius: 50%;width: 35px;"><path fill-rule="evenodd" d="M7.5 3.75A1.5 1.5 0 006 5.25v13.5a1.5 1.5 0 001.5 1.5h6a1.5 1.5 0 001.5-1.5V15a.75.75 0 011.5 0v3.75a3 3 0 01-3 3h-6a3 3 0 01-3-3V5.25a3 3 0 013-3h6a3 3 0 013 3V9A.75.75 0 0115 9V5.25a1.5 1.5 0 00-1.5-1.5h-6zm10.72 4.72a.75.75 0 011.06 0l3 3a.75.75 0 010 1.06l-3 3a.75.75 0 11-1.06-1.06l1.72-1.72H9a.75.75 0 010-1.5h10.94l-1.72-1.72a.75.75 0 010-1.06z" clip-rule="evenodd"></path></svg></span>
+            </a>
+
+        </div>
+    </div>
+    <!-- * App Header -->
+<br><br><br>
+<style>
+
+#toast-container > .toast-success { background-color: #198754 !important; color: white !important; }
+#toast-container > .toast-error { background-color: #dc3545 !important; }
+</style>
+
+<div class="container">
+    <div class="px-2 pt-0 ">
+<!-- Bootstrap 5 & Boxicons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+<!-- Modal -->
+<div class="modal fade" id="loanInfoModal" tabindex="-1" aria-labelledby="loanInfoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content border-0 rounded-4 shadow-lg">
+      <div class="modal-body p-4 text-center">
+
+
+        <i class="bx bx-info-circle text-primary fs-1 mb-3"></i>
+        <h5 class="fw-semibold mb-3">গুরুত্বপূর্ণ নির্দেশনা</h5>
+        <p class="text-muted small px-md-3">
+          দয়া করে মনে রাখবেন: অবশ্যই সঠিক মোবাইল নাম্বার এবং NID দিয়ে লোন আবেদন করুন। <br>
+          কিভাবে সঠিকভাবে লোন আবেদন করবেন তা অবশ্যই নিচে ইউটিউব আইকনে ক্লিক করে সম্পূর্ণ ভিডিওটি দেখে নিন এবং সেই অনুযায়ী আবেদন করুন।
+        </p>
+        <div class="d-flex justify-content-center gap-1 mt-4 flex-wrap">
+          <button onclick="openYouTubeApp('/')" class="btn btn-danger d-flex align-items-center gap-1 px-2">
+            <i class="bx bxl-youtube fs-5"></i> ভিডিও দেখুন
+          </button>
+          <button class="btn btn-success d-flex align-items-center gap-1 px-2" data-bs-dismiss="modal">
+            <i class="bx bx-check fs-5"></i> বুঝতে পেরেছি
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Auto Open Script -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const modal = new bootstrap.Modal(document.getElementById('loanInfoModal'));
+    modal.show();
+  });
+
+  function openYouTubeApp(videoId) {
+    window.open(`https://www.youtube.com/watch?v=${videoId}`, '_blank');
+  }
+</script>
+
+        <div class="row mt-0 mb-1 text-center" style="background: #ffffff; border-radius: 10px;">
+
+		<h1 class="text-lg mb-1 text-[#dc2625]">স্বাগতম, জনাব!</h1>
+		<p class="text-sm text-gray-600 mb-2">আপনার আর্থিক সহায়তার জন্য আমরা প্রস্তুত</p>
+		<a href="loanapply.php">
+			<button class="text-white" style="background: #16a34a;padding: 7px 7px;border: none;border-radius: 8px;margin-bottom:5px;">
+				💰 লোন আবেদন করুন
+			</button>
+		</a>
+
+	<hr>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="loanapply.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-shield-plus text-2xl text-[#dd7e8a]" style="font-size: 30px;"></i></center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">লোন আবেদন</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="withdraw.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-shield-minus text-2xl text-[#6ea787]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">ক্যাশ আউট</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="loan_return.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-wallet text-2xl text-[#3ba0a0]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">জমা দিন</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="profile.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-user-circle text-2xl text-[#e78a5c]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">প্রোফাইল</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="loan_history.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-spreadsheet text-2xl text-[#915799]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">আমার লোন</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="service_requests_statement.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-spreadsheet text-2xl text-[#5d7669]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">লেনদেনসমূহ</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="/" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bxl-whatsapp text-2xl text-[#be5198]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">যোগাযোগ</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-3 px-0">
+                <a href="about.php" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <i class="bx bx-info-circle text-2xl text-[#957360]" style="font-size: 30px;"></i> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">সম্পর্কে</h6>
+                    </div>
+
+                </a>
+            </div>
+        </div>
+        
+        
+        
+        <div class="row mt-1" style="background: #f9f9f9; border: 0px solid #000; border-radius: 10px;">
+            <div id="carouselExampleAutoplaying" class="carousel slide p-0" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                                            <div class="carousel-item active">
+                            <a href="/" target="_blank">
+                                <img src="../images/slider/loan_1703837924854.png" class="d-block rounded" alt="loan_1703837924854.png" style="height: 150px !important;width: 100%;">
+                            </a>
+                        </div>
+                                            <div class="carousel-item ">
+                            <a href="/" target="_blank">
+                                <img src="../images/slider/hjkk.png" class="d-block rounded" alt="hjkk.png" style="height: 150px !important;width: 100%;">
+                            </a>
+                        </div>
+                                            <div class="carousel-item ">
+                            <a href="/" target="_blank">
+                                <img src="../images/slider/nbnhjh.png" class="d-block rounded" alt="nbnhjh.png" style="height: 150px !important;width: 100%;">
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+        
+        <div class="row mt-1 text-center" style="background: #ffffff; border-radius: 10px;">
+		<p class="text-sm text-gray-600 mb-0">বিশ্বস্ত আর্থিক প্রতিষ্ঠান থেকে সেবা নিন</p>
+		<p class="text-[#dc2625]" style="font-size: 20px;font-weight: 700;margin-bottom:-5px;">আমাদের পার্টনার</p>
+            <div style="align-items: center;" class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <img src="/images/city-bank.png" alt="Dailyloan24" style="border-radius: 5px;" width="50" height="50"></center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">সিটি ব্যাংক</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <img src="/images/brac-bank.png" alt="Dailyloan24" style="border-radius: 5px;" width="50" height="50"> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">ব্রাক ব্যাংক</h6>
+                    </div>
+
+                </a>
+            </div>
+            <div style="align-items: center;" class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <div style="height: 100%; border-radius: 3px;" class="row-3 p-1">
+                        <center> <img src="/images/sonali-bank.png" alt="Dailyloan24" style="border-radius: 5px;" width="50" height="50"> </center>
+                        <h6 class="text-center" style="color: #000; font-size: 12px;font-weight: 400;">সোনালী ব্যাংক</h6>
+                    </div>
+
+                </a>
+            </div>
+        </div>
+        
+<br>
+<br>
+<br>
+
+        
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script>
+    $(document).ready(function () {
+        toastr.options = { "closeButton": true, "progressBar": true };
+
+        
+            });
+</script>
+
+<footer class="footer py-1 fixed-bottom" style="border-radius: 5px 5px 0px 0px;border-top: 1px solid #454545;background: #fff;">
+    <div class="container">
+        <div class="row no-gutters justify-content-around text-center">
+
+                            <div class="col-4">
+                    <a href="/" style="text-decoration: none;">
+                        <i class="bx bx-home text-2xl text-[#5d7669]" style="font-size: 30px;"></i>
+                        <p class="text-dark mb-0">হোম</p>
+                    </a>
+                </div>
+
+                <div class="col-4">
+                    <a href="loanapply.php" style="text-decoration: none;">
+                        <i class="bx bx-money text-2xl text-[#5d7669]" style="font-size: 30px;"></i>
+                        <p class="text-dark mb-0">লোন</p>
+                    </a>
+                </div>
+
+                <div class="col-4">
+                    <a href="service_requests_statement.php" style="text-decoration: none;">
+                        <i class="bx bx-envelope text-2xl text-[#5d7669]" style="font-size: 30px;"></i>
+                        <p class="text-dark mb-0">ইনবক্স</p>
+                    </a>
+                </div>
+            
+
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Toastr JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    var modal = document.getElementById("noticeModal");
+    var openBtn = document.getElementById("openNotice");
+    var closeBtn = document.getElementById("closeNotice");
+    var body = document.body;
+    openBtn.addEventListener("click", function() {
+        modal.style.display = "block";
+        body.classList.add("blurred"); // Apply blur effect
+    });
+    closeBtn.addEventListener("click", function() {
+        modal.style.display = "none";
+        body.classList.remove("blurred"); // Remove blur effect
+    });
+    window.addEventListener("click", function(event) {
+        if (event.target === modal) {
+            modal.style.display = "none";
+            body.classList.remove("blurred"); // Remove blur effect
+        }
+    });
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const savedTheme = localStorage.getItem("selectedTheme") || "fahim-1";
+        document.body.classList.add(savedTheme);
+
+        document.querySelectorAll(".theme-button").forEach(button => {
+            button.addEventListener("click", () => {
+                document.body.classList.remove("fahim-1", "fahim-2", "fahim-3", "fahim-4", "fahim-5", "fahim-6", "fahim-7", "fahim-8", "fahim-9", "fahim-10");
+                document.body.classList.add(button.dataset.theme);
+                localStorage.setItem("selectedTheme", button.dataset.theme);
+            });
+        });
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function updateTime() {
+            // Get current time in Dhaka timezone
+            const now = new Date().toLocaleString("en-US", { 
+                timeZone: "Asia/Dhaka", 
+                hour: "2-digit", 
+                minute: "2-digit", 
+                second: "2-digit",
+                hour12: true 
+            });
+
+            // Update time in the HTML
+            document.getElementById("dhaka-time").textContent = now;
+        }
+
+        // Update time every second
+        setInterval(updateTime, 1000);
+        updateTime(); // Call once immediately
+    </script>
+    
+</body>
+</html>
